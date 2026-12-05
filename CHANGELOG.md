@@ -1,3 +1,12 @@
+# [2.7.0](https://github.com/telnetdoogie/docker-par2cmdline/compare/v2.6.0...v2.7.0) (2026-12-05)
+
+
+### Features
+
+* **deps:** bump release for updated dependencies and base image ([97d4511](https://github.com/telnetdoogie/docker-par2cmdline/commit/97d451108c721292681565fadd3c9f9af33b1104))
+
+
+
 # [2.6.0](https://github.com/telnetdoogie/docker-par2cmdline/compare/v2.5.0...v2.6.0) (2026-08-21)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * **deps:** bump release for updated dependencies ([faac233](https://github.com/telnetdoogie/docker-par2cmdline/commit/faac2334b0b596b5c96fafd3acd05df8a005d816))
-
-
-
-# [2.2.0](https://github.com/telnetdoogie/docker-par2cmdline/compare/v2.1.0...v2.2.0) (2025-06-16)
-
-
-### Features
-
-* **deps:** bump release for updated dependencies ([a44d240](https://github.com/telnetdoogie/docker-par2cmdline/commit/a44d240f2a04e9a8ae0e23eb53554bfbbad83a37))
 
 
 
